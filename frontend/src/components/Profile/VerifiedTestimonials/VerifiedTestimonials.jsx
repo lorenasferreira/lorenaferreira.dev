@@ -62,6 +62,27 @@ const testimonials = [
     websiteUrl: "https://www.bmvmakeup.com/",
     publishedAt: "2026-11-18",
   },
+  {
+    id: 3,
+    clientName: "Thais da Costa Leite",
+    clientRoleKey: "profile.verified_testimonials.thais_client",
+    clientAvatar: "/assets/img/projects/portuguese-with-thais/thais-logo.svg",
+    avatarAlt: "",
+    verified: true,
+    originalLanguage: "en",
+    originalMessage:
+      "an amazing professional who built the site with dedication, patience and talent.",
+    translations: {
+      pt: "uma profissional incrível que criou o site com dedicação, paciência e talento.",
+      es: "una profesional increíble que creó el sitio web con dedicación, paciencia y talento.",
+      fr: "une professionnelle formidable qui a créé le site avec dévouement, patience et talent.",
+    },
+    projectName: "Portuguese with Thais",
+    projectSlug: "portuguese-with-thais",
+    recommendationSource: "LinkedIn",
+    linkedinUrl: "https://www.linkedin.com/feed/update/urn:li:share:7533847876804718592/",
+    websiteUrl: "https://portuguesewiththais.com",
+  },
 ];
 
 function VerifiedTestimonials() {
@@ -118,7 +139,7 @@ function VerifiedTestimonials() {
                 className={styles.avatar}
                 src={testimonial.clientAvatar}
                 style={{ objectPosition: testimonial.avatarPosition }}
-                alt={testimonial.clientName}
+                alt={testimonial.avatarAlt ?? testimonial.clientName}
               />
 
               <div className={styles.content}>
