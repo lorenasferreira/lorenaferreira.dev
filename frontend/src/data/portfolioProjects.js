@@ -27,7 +27,7 @@ export const portfolioProjects = [
     thumbnail: `${imageRoot}/portuguese-with-thais/thais-logo.svg`,
     cover: `${imageRoot}/portuguese-with-thais/home-desktop.webp`,
     screenshots: ["brazilian-soul-desktop.webp", "booking-mobile.webp"],
-    walkthrough: { desktop: { file: "portuguese-with-thais-walkthrough.mp4", width: 1280, height: 690 } },
+    walkthrough: { desktop: { file: "portuguese-with-thais-walkthrough.mp4", width: 1280, height: 800 } },
   },
   {
     slug: "marinarodriiphoto",
